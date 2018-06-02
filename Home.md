@@ -1,0 +1,1 @@
+This page contains all the pages which describes development process, project future and steps to get it run which is not covered in readme.
